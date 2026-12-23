@@ -1,0 +1,87 @@
+# ---------------------------------------------------------------------------
+# Guardrails for the public repository. Default is DENY for anything internal
+# or derived from VinDr-Mammo; un-ignore deliberately, never by accident.
+# ---------------------------------------------------------------------------
+
+# 1) Internal working files: anything at the repository root starting with "_"
+#    (_INTERNAL_HOUSEKEEPING_NOTES.md, _MANIFEST.tsv, _originals_before_wilson_patch/, ...)
+#    Anchored with "/" so Python's __init__.py and nested files are NOT affected.
+/_*
+
+# 2) VinDr-Mammo and everything derived from it. Name rules carry NO trailing slash on purpose:
+#    "data/" would not match a SYMLINK named data, and git would then commit the link (and the
+#    absolute local path it points to).
+#    (PhysioNet Restricted Health Data License 1.5.0 -- must not be redistributed)
+data
+results
+colab_zips
+images_png
+vindr_merged_images
+vindr_reports
+*.dcm
+*.dicom
+# the repository ships no images at all
+*.png
+*.jpg
+*.jpeg
+# retrieval index (stores per-study annotations verbatim) and neighbour caches
+chroma*
+*.sqlite3
+rag_cache
+# embeddings and fine-tuned weights
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar
+*.gguf
+# model outputs conditioned on the data -- ship only after the data-use decision.
+# inference_results/ holds the label table, predictions, splits and embeddings: everything
+# reproduce_paper_numbers.ipynb reads. Four of those files carry the 4,999 VinDr-Mammo study ids.
+# It is locked twice on purpose: by the folder rule AND by the file-type rules under it (plus *.npz
+# above for the embeddings), so deleting any ONE line releases nothing. See RELEASE SWITCH at the end.
+inference_results/
+inference_results/**/*.csv
+inference_results/**/*.csv.gz
+inference_results/**/*.txt
+rag_results
+predictions
+results/raw/
+# data bundles built for Colab
+*.zip
+
+# 3) Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# 4) Third-party code that must be cloned at run time, never vendored
+MammoWise
+Mammo-CLIP
+MedRAG
+MIRAGE
+
+# 5) OS, editor and Python litter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# RELEASE SWITCH for inference_results/ -- leave commented until the data-use
+# decision says these files may be redistributed. To release: (1) delete the four
+# "inference_results" rules above, (2) uncomment the four lines below. They must
+# stay at the END of this file: a later rule overrides an earlier one.
+# inference_results/ is the consolidated form (13 files): no images, report text, index or file paths.
+# ---------------------------------------------------------------------------
+# !inference_results/**/
+# !inference_results/**
+# inference_results/**/.DS_Store
+# inference_results/**/.ipynb_checkpoints/

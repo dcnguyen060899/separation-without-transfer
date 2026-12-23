@@ -1,0 +1,16 @@
+# For the GPU and local-inference steps. The Colab notebooks install these themselves in their first cell;
+# this file records them in one place. Only transformers was pinned in the original runs (Colab, Jun-Jul 2026,
+# Python 3.11, A100); the other versions were whatever Colab resolved at the time and were not recorded.
+transformers==4.57.3
+open_clip_torch
+chromadb
+qwen-vl-utils
+accelerate
+albumentations
+huggingface_hub
+torch
+scikit-learn
+# local LLaVA-Med notebooks (they talk to an Ollama server over HTTP):
+requests
+tqdm
+# Ollama itself is not a Python package: https://ollama.com  then:  ollama pull rohithbojja/llava-med-v1.6:latest

@@ -1,0 +1,15 @@
+# For the laptop steps: preprocessing/make_split.py, paper_numbers/ (no GPU, no VinDr-Mammo images).
+# These are the versions the stored ledger (183 checks) was produced with, on Python 3.14.
+# Any recent versions should work; three P@1 values are sensitive to float32 rounding and may move by one study.
+numpy==2.4.1
+scipy==1.16.2
+pandas==2.3.3
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel
+# preprocessing/data_preprocessing.ipynb additionally uses:
+pillow
+tqdm
+matplotlib
+nbconvert
+requests          # the local LLaVA-Med notebooks talk to Ollama over HTTP

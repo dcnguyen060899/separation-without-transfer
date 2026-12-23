@@ -1,0 +1,184 @@
+where,claim,printed_in_paper,expected,recomputed,ok
+Sec 3.1,"labelled studies (5,000 minus one with incomplete views)",True,4999,4999,True
+Sec 3.1,training studies,True,3999,3999,True
+Sec 3.1,held-out test studies,True,1000,1000,True
+Sec 3.1,train and test share no study,True,0,0,True
+Sec 3.1 / 3.6,test class sizes healthy/benign/suspicious,True,"(487, 410, 103)","(487, 410, 103)",True
+Sec 3.1,train share of the 80:20 split,True,0.8,0.8,True
+Sec 3.1,majority-class floor P@1,True,0.487,0.487,True
+Table 1 note,OpenCLIP frozen: embedding dimensionality,True,512,512,True
+Table 1,OpenCLIP frozen: train P@1,True,0.455,0.45536,True
+Table 1,OpenCLIP frozen: train/test margin ratio,True,1.14,1.1441,True
+Table 1,OpenCLIP frozen: effective rank,True,10.53,10.5309,True
+Table 1,OpenCLIP frozen: test P@1,True,0.432,0.432,True
+Table 1,OpenCLIP frozen: vs. floor,True,below,below,True
+Table 1 note,OpenCLIP +SupCon: embedding dimensionality,True,512,512,True
+Table 1,OpenCLIP +SupCon: train P@1,True,0.51,0.51013,True
+Table 1,OpenCLIP +SupCon: train/test margin ratio,True,4.73,4.7263,True
+Table 1,OpenCLIP +SupCon: effective rank,True,1.1,1.1016,True
+Table 1,OpenCLIP +SupCon: test P@1,True,0.458,0.458,True
+Table 1,OpenCLIP +SupCon: vs. floor,True,tied,tied,True
+Table 1 note,BiomedCLIP frozen: embedding dimensionality,True,512,512,True
+Table 1,BiomedCLIP frozen: train P@1,True,0.45,0.45011,True
+Table 1,BiomedCLIP frozen: train/test margin ratio,True,0.94,0.9389,True
+Table 1,BiomedCLIP frozen: effective rank,True,9.07,9.0686,True
+Table 1,BiomedCLIP frozen: test P@1,True,0.442,0.442,True
+Table 1,BiomedCLIP frozen: vs. floor,True,below,below,True
+Table 1 note,BiomedCLIP +SupCon: embedding dimensionality,True,512,512,True
+Table 1,BiomedCLIP +SupCon: train P@1,True,0.547,0.54739,True
+Table 1,BiomedCLIP +SupCon: train/test margin ratio,True,4.81,4.8122,True
+Table 1,BiomedCLIP +SupCon: effective rank,True,2.37,2.3665,True
+Table 1,BiomedCLIP +SupCon: test P@1,True,0.491,0.491,True
+Table 1,BiomedCLIP +SupCon: vs. floor,True,tied,tied,True
+Table 1 note,BioCLIP frozen: embedding dimensionality,True,512,512,True
+Table 1,BioCLIP frozen: train P@1,True,0.458,0.45761,True
+Table 1,BioCLIP frozen: train/test margin ratio,True,1.13,1.1348,True
+Table 1,BioCLIP frozen: effective rank,True,20.15,20.1504,True
+Table 1,BioCLIP frozen: test P@1,True,0.419,0.419,True
+Table 1,BioCLIP frozen: vs. floor,True,below,below,True
+Table 1 note,BioCLIP +SupCon: embedding dimensionality,True,512,512,True
+Table 1,BioCLIP +SupCon: train P@1,True,0.546,0.54564,True
+Table 1,BioCLIP +SupCon: train/test margin ratio,True,5.11,5.1124,True
+Table 1,BioCLIP +SupCon: effective rank,True,2.47,2.468,True
+Table 1,BioCLIP +SupCon: test P@1,True,0.464,0.464,True
+Table 1,BioCLIP +SupCon: vs. floor,True,tied,tied,True
+Table 1 note,Mammo-CLIP frozen: embedding dimensionality,True,2048,2048,True
+Table 1,Mammo-CLIP frozen: train P@1,True,0.519,0.51888,True
+Table 1,Mammo-CLIP frozen: train/test margin ratio,True,1.26,1.2551,True
+Table 1,Mammo-CLIP frozen: effective rank,True,7.2,7.1951,True
+Table 1,Mammo-CLIP frozen: test P@1,True,0.513,0.513,True
+Table 1,Mammo-CLIP frozen: vs. floor,True,tied,tied,True
+Table 1 note,Mammo-CLIP +SupCon: embedding dimensionality,True,2048,2048,True
+Table 1,Mammo-CLIP +SupCon: train P@1,True,0.578,0.57814,True
+Table 1,Mammo-CLIP +SupCon: train/test margin ratio,True,1.15,1.1486,True
+Table 1,Mammo-CLIP +SupCon: effective rank,True,13.25,13.2479,True
+Table 1,Mammo-CLIP +SupCon: test P@1,True,0.585,0.585,True
+Table 1,Mammo-CLIP +SupCon: vs. floor,True,above,above,True
+Abstract,"Mammo-CLIP +SupCon above floor, one-sided binomial p",True,3.3e-10,3.3e-10,True
+Sec 4.1,"train-margin inflation, smallest (x)",True,9,9.36,True
+Sec 4.1,"train-margin inflation, largest (x)",True,23,22.72,True
+Sec 4.1,"held-out margin inflation, smallest (x)",True,2,2.08,True
+Sec 4.1,"held-out margin inflation, largest (x)",True,5.5,5.5,True
+Sec 4.1,"tuned out-of-domain ratio, smallest",True,4.73,4.7263,True
+Sec 4.1,"tuned out-of-domain ratio, largest",True,5.11,5.1124,True
+Sec 4.1,"tuned out-of-domain eff. rank, smallest",True,1.1,1.1016,True
+Sec 4.1,"tuned out-of-domain eff. rank, largest",True,2.47,2.468,True
+Table 1,OpenCLIP: marker on +SupCon test P@1,True,,,True
+Table 1,BiomedCLIP: marker on +SupCon test P@1,True,*,*,True
+Table 1,BioCLIP: marker on +SupCon test P@1,True,*,*,True
+Table 1,Mammo-CLIP: marker on +SupCon test P@1,True,†,†,True
+Table 1,OpenCLIP frozen: susp. vote (n = 103),True,0.136,0.13592,True
+Table 1,OpenCLIP +SupCon: susp. vote (n = 103),True,0.214,0.21359,True
+Table 1,BiomedCLIP frozen: susp. vote (n = 103),True,0.107,0.1068,True
+Table 1,BiomedCLIP +SupCon: susp. vote (n = 103),True,0.204,0.20388,True
+Table 1,BioCLIP frozen: susp. vote (n = 103),True,0.136,0.13592,True
+Table 1,BioCLIP +SupCon: susp. vote (n = 103),True,0.252,0.25243,True
+Table 1,Mammo-CLIP frozen: susp. vote (n = 103),True,0.146,0.14563,True
+Table 1,Mammo-CLIP +SupCon: susp. vote (n = 103),True,0.291,0.29126,True
+Table 1,OpenCLIP -> Qwen2.5-VL: suspicion accuracy change (rel. %),True,-2.6,-2.581,True
+Table 1,OpenCLIP -> Qwen2.5-VL: marker,True,,,True
+Table 1,OpenCLIP -> LLaVA-Med: suspicion accuracy change (rel. %),True,-2.2,-2.247,True
+Table 1,OpenCLIP -> LLaVA-Med: marker,True,,,True
+Table 1,OpenCLIP -> MedGemma: suspicion accuracy change (rel. %),True,2.0,2.007,True
+Table 1,OpenCLIP -> MedGemma: marker,True,,,True
+Table 1,BiomedCLIP -> Qwen2.5-VL: suspicion accuracy change (rel. %),True,11.0,10.984,True
+Table 1,BiomedCLIP -> Qwen2.5-VL: marker,True,*,*,True
+Table 1,BiomedCLIP -> LLaVA-Med: suspicion accuracy change (rel. %),True,7.9,7.889,True
+Table 1,BiomedCLIP -> LLaVA-Med: marker,True,,,True
+Table 1,BiomedCLIP -> MedGemma: suspicion accuracy change (rel. %),True,16.4,16.429,True
+Table 1,BiomedCLIP -> MedGemma: marker,True,†,†,True
+Table 1,BioCLIP -> Qwen2.5-VL: suspicion accuracy change (rel. %),True,3.7,3.696,True
+Table 1,BioCLIP -> Qwen2.5-VL: marker,True,,,True
+Table 1,BioCLIP -> LLaVA-Med: suspicion accuracy change (rel. %),True,6.6,6.557,True
+Table 1,BioCLIP -> LLaVA-Med: marker,True,,,True
+Table 1,BioCLIP -> MedGemma: suspicion accuracy change (rel. %),True,2.0,2.034,True
+Table 1,BioCLIP -> MedGemma: marker,True,,,True
+Table 1,Mammo-CLIP -> Qwen2.5-VL: suspicion accuracy change (rel. %),True,20.7,20.696,True
+Table 1,Mammo-CLIP -> Qwen2.5-VL: marker,True,†,†,True
+Table 1,Mammo-CLIP -> LLaVA-Med: suspicion accuracy change (rel. %),True,15.6,15.607,True
+Table 1,Mammo-CLIP -> LLaVA-Med: marker,True,†,†,True
+Table 1,Mammo-CLIP -> MedGemma: suspicion accuracy change (rel. %),True,4.0,4.012,True
+Table 1,Mammo-CLIP -> MedGemma: marker,True,,,True
+Abstract,Mammo-CLIP frozen test P@1,True,0.513,0.513,True
+Abstract,Mammo-CLIP +SupCon test P@1,True,0.585,0.585,True
+Abstract,"suspicion, Mammo-CLIP -> Qwen2.5-VL (rel. %)",True,20.7,20.696,True
+Abstract,"suspicion, Mammo-CLIP -> LLaVA-Med (rel. %)",True,15.6,15.607,True
+Abstract,"BI-RADS, Mammo-CLIP -> Qwen2.5-VL (rel. %)",True,23.2,23.23,True
+Abstract,"BI-RADS, Mammo-CLIP -> LLaVA-Med (rel. %)",True,14.6,14.634,True
+Abstract,OpenCLIP frozen retrieves significantly below the floor,True,below,below,True
+Abstract,BiomedCLIP frozen retrieves significantly below the floor,True,below,below,True
+Abstract,BioCLIP frozen retrieves significantly below the floor,True,below,below,True
+Sec 3.6,size of the pre-specified contrast family,True,28,28,True
+Sec 4.2 par.1,fine-tuned BiomedCLIP held-out P@1 (tied with floor),True,0.491,0.491,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: frozen suspicion accuracy,True,0.28,0.28,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: frozen BI-RADS accuracy,True,0.2,0.2,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: suspicion gain (rel. %),True,16.4,16.429,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: BI-RADS gain (rel. %),True,27.0,27.0,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: suspicion gain (absolute),True,0.046,0.046,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: BI-RADS gain (absolute),True,0.054,0.054,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: suspicion gain significant,True,True,True,True
+Sec 4.2 par.1,MedGemma x BiomedCLIP: BI-RADS gain significant,True,True,True,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: frozen suspicion accuracy,False,0.324,0.324,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: frozen BI-RADS accuracy,False,0.248,0.248,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: suspicion gain (rel. %),True,4.0,4.012,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: BI-RADS gain (rel. %),True,3.6,3.629,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: suspicion gain (absolute),False,0.013,0.013,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: suspicion gain not significant,True,True,True,True
+Sec 4.2 par.1,MedGemma x Mammo-CLIP: BI-RADS gain not significant,True,True,True,True
+Sec 4.2 par.1,Qwen2.5-VL x Mammo-CLIP suspicion gain (rel. %),True,20.7,20.696,True
+Sec 4.2 par.1,LLaVA-Med x Mammo-CLIP suspicion gain (rel. %),True,15.6,15.607,True
+Extra: F1 by class,"macro-F1, frozen",False,0.366,0.36571,True
+Extra: F1 by class,"macro-F1, fine-tuned",False,0.475,0.47503,True
+Extra: F1 by class,macro-F1 gain (absolute),False,0.109,0.10932,True
+Extra: F1 by class,macro-F1 gain (rel. %),False,29.9,29.891,True
+Extra: F1 by class,"F1 on healthy, frozen",False,0.59,0.58969,True
+Extra: F1 by class,"F1 on healthy, fine-tuned",False,0.695,0.69548,True
+Extra: F1 by class,"F1 on benign, frozen",False,0.488,0.48821,True
+Extra: F1 by class,"F1 on benign, fine-tuned",False,0.605,0.6046,True
+Extra: F1 by class,"F1 on suspicious, frozen",False,0.019,0.01923,True
+Extra: F1 by class,"F1 on suspicious, fine-tuned",False,0.125,0.125,True
+Extra: F1 by class,"macro-F1 gain: paired-bootstrap 95% interval, lower end",False,0.07,0.069,True
+Extra: F1 by class,"macro-F1 gain: paired-bootstrap 95% interval, upper end",False,0.15,0.1497,True
+Extra: F1 by class,"macro-F1 gain: resamples at or below zero, of 10,000",False,0,0,True
+Sec 4.2 par.2 / Fig 4,studies gained overall,True,107,107,True
+Sec 4.2 par.2 / Fig 4,routine: n,True,807,807,True
+Sec 4.2 par.2 / Fig 4,routine: studies gained (net),True,91,91,True
+Sec 4.2 par.2 / Fig 4,routine: frozen accuracy,True,0.595,0.5948,True
+Sec 4.2 par.2 / Fig 4,routine: fine-tuned accuracy,True,0.708,0.70756,True
+Sec 4.2 par.2 / Fig 4,routine: change significant (p < 0.05),True,True,True,True
+Sec 4.2 par.2 / Fig 4,follow-up: n,True,90,90,True
+Sec 4.2 par.2 / Fig 4,follow-up: studies gained (net),True,10,10,True
+Sec 4.2 par.2 / Fig 4,follow-up: frozen accuracy,True,0.4,0.4,True
+Sec 4.2 par.2 / Fig 4,follow-up: fine-tuned accuracy,True,0.511,0.51111,True
+Sec 4.2 par.2 / Fig 4,follow-up: change significant (p < 0.05),True,False,False,True
+Sec 4.2 par.2 / Fig 4,biopsy: n,True,103,103,True
+Sec 4.2 par.2 / Fig 4,biopsy: studies gained (net),True,6,6,True
+Sec 4.2 par.2 / Fig 4,biopsy: frozen accuracy,True,0.01,0.00971,True
+Sec 4.2 par.2 / Fig 4,biopsy: fine-tuned accuracy,True,0.068,0.06796,True
+Sec 4.2 par.2 / Fig 4,biopsy: change significant (p < 0.05),True,False,False,True
+Sec 4.2 par.2 / Fig 4,routine: accuracy change,True,0.113,0.11276,True
+Sec 4.2 par.2 / Fig 4,follow-up: accuracy change,True,0.111,0.11111,True
+Fig 4,"biopsy band, correct studies when frozen (of 103)",True,1,1,True
+Fig 4,"biopsy band, correct studies when fine-tuned (of 103)",True,7,7,True
+Sec 4.2 par.2 / Fig 4,biopsy band: correct when frozen,True,1,1,True
+Sec 4.2 par.2 / Fig 4,biopsy band: correct when fine-tuned,True,7,7,True
+Limitations,suspicious studies in the test set,True,103,103,True
+Limitations,Qwen2.5-VL: suspicious studies newly correct,True,7,7,True
+Limitations,Qwen2.5-VL: suspicious studies newly wrong,True,1,1,True
+Limitations,Qwen2.5-VL: net,True,6,6,True
+Limitations,LLaVA-Med: suspicious studies newly correct,True,9,9,True
+Limitations,LLaVA-Med: suspicious studies newly wrong,True,8,8,True
+Limitations,LLaVA-Med: net,True,1,1,True
+Extra: shared images,test studies that share image files with a training study,False,12,12,True
+Extra: shared images,"of those, exact copies of a training study (all four views)",False,11,11,True
+Extra: shared images,test studies that remain without them,False,988,988,True
+Extra: shared images,verdicts against the floor that change without the duplicates,False,"('OpenCLIP +SupCon',)","('OpenCLIP +SupCon',)",True
+Extra: shared images,OpenCLIP +SupCon verdict without the duplicates,False,below,below,True
+Extra: shared images,Mammo-CLIP +SupCon verdict without the duplicates,False,above,above,True
+Extra: shared images,Mammo-CLIP -> Qwen2.5-VL suspicion gain without the duplicates (rel. %),False,21.3,21.289,True
+Extra: shared images,Mammo-CLIP -> LLaVA-Med suspicion gain without the duplicates (rel. %),False,16.0,16.016,True
+Extra: shared images,exact duplicate pairs inside the training set,False,31,31,True
+Extra: shared images,training studies in those pairs,False,62,62,True
+Extra: shared images,"of those, suspicious",False,49,49,True
+Extra: shared images,pairs with both copies in the SupCon fitting set (seen twice per epoch),False,26,26,True
+Extra: shared images,largest change in train-P@1 without the duplicated studies,False,0.008,0.00764,True
